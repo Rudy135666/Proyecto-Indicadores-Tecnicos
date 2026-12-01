@@ -1,0 +1,8 @@
+# Dependencias de la app (Streamlit Cloud), del escáner (GitHub Actions) y del notebook
+streamlit>=1.50.0
+pandas>=2.1.0
+numpy>=1.26.0
+plotly>=5.22.0
+yfinance>=0.2.54
+matplotlib>=3.8.0
+scipy>=1.11.0

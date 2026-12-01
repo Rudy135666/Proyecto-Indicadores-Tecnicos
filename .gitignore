@@ -1,0 +1,28 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+ENV/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secretos de Streamlit
+.streamlit/secrets.toml
+
+# Materiales que se entregan por separado (análisis, reporte y capturas)
+notebooks/
+reporte/
+docs/
