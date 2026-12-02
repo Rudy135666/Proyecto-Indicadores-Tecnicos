@@ -35,3 +35,15 @@ fecha_escaneo_utc,fecha_dato,activo,moneda,cierre,regimen,modulo,adx,rsi,pct_b,v
 2026-12-01T11:08:40Z,2026-11-30,SPY,USD,732.92,Tendencia bajista,Reversión (EST1),25.1,47.0,0.44,-1,-1,-1,-3,COMPRAR,
 2026-12-01T11:08:40Z,2026-11-30,TSLA,USD,413.73,Lateral,Tendencia (MM4),10.5,60.0,0.95,1,1,1,3,MANTENER,ADX < 25 (sin tendencia)
 2026-12-01T11:08:40Z,2026-12-01,BTC-USD,USD,61359.29,Tendencia bajista,Reversión (EST1),48.3,36.8,0.43,-1,-1,1,-1,MANTENER,
+2026-12-02T17:46:24Z,2026-12-01,NAFTRAC.MX,MXN,71.36,Tendencia alcista,Tendencia (MM4),30.4,62.1,0.67,1,1,-1,1,MANTENER,
+2026-12-02T17:46:24Z,2026-12-02,AAPL,USD,351.32,Lateral,Tendencia (MM4),11.7,52.5,0.51,1,1,-1,1,MANTENER,Squeeze de volatilidad; ADX < 25 (sin tendencia)
+2026-12-02T17:46:24Z,2026-12-02,AMD,USD,461.66,Lateral,Tendencia (MM4),20.6,46.5,0.42,-1,-1,-1,-3,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-02T17:46:24Z,2026-12-02,AMZN,USD,262.39,Lateral,Tendencia (MM4),8.4,53.7,0.58,1,1,-1,1,MANTENER,ADX < 25 (sin tendencia)
+2026-12-02T17:46:24Z,2026-12-02,BTC-USD,USD,59415.57,Tendencia bajista,Reversión (EST1),47.6,28.3,0.28,-1,-1,1,-1,MANTENER,RSI < 30 (sobreventa)
+2026-12-02T17:46:24Z,2026-12-02,FEMSAUBD.MX,MXN,248.43,Tendencia alcista,Tendencia (MM4),35.4,60.3,0.78,1,1,1,3,MANTENER,Squeeze de volatilidad
+2026-12-02T17:46:24Z,2026-12-02,GOOGL,USD,293.54,Lateral,Tendencia (MM4),18.9,49.9,0.73,-1,-1,1,-1,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-02T17:46:24Z,2026-12-02,META,USD,646.3,Lateral,Tendencia (MM4),23.4,54.3,0.81,-1,1,1,1,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-02T17:46:24Z,2026-12-02,MSFT,USD,474.82,Lateral,Tendencia (MM4),20.9,34.1,0.12,-1,-1,-1,-3,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-02T17:46:24Z,2026-12-02,NVDA,USD,151.96,Tendencia bajista,Reversión (EST1),44.3,39.8,0.35,-1,-1,-1,-3,MANTENER,
+2026-12-02T17:46:24Z,2026-12-02,SPY,USD,740.25,Lateral,Tendencia (MM4),24.6,50.1,0.56,-1,1,-1,-1,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-02T17:46:24Z,2026-12-02,TSLA,USD,423.21,Lateral,Tendencia (MM4),10.7,62.1,0.96,1,1,1,3,MANTENER,ADX < 25 (sin tendencia)
