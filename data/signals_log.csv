@@ -76,10 +76,22 @@ fecha_escaneo_utc,fecha_dato,activo,moneda,cierre,regimen,modulo,adx,rsi,pct_b,v
 2026-12-08T07:50:31Z,2026-12-07,AAPL,USD,349.46,Lateral,Tendencia (MM4),12.2,50.9,0.37,1,1,-1,1,MANTENER,Squeeze de volatilidad; ADX < 25 (sin tendencia)
 2026-12-08T07:50:31Z,2026-12-07,AMD,USD,428.69,Lateral,Tendencia (MM4),19.0,42.9,0.25,-1,-1,-1,-3,ESPERAR,ADX < 25 (sin tendencia)
 2026-12-08T07:50:31Z,2026-12-07,AMZN,USD,255.26,Lateral,Tendencia (MM4),8.5,48.6,0.36,1,-1,-1,-1,MANTENER,ADX < 25 (sin tendencia)
+2026-12-09T07:01:40Z,2026-12-07,FEMSAUBD.MX,MXN,256.37,Tendencia alcista,Tendencia (MM4),39.6,67.8,1.02,1,1,1,3,MANTENER,Cierre arriba de la banda superior
 2026-12-08T07:50:31Z,2026-12-07,GOOGL,USD,287.75,Lateral,Tendencia (MM4),15.9,47.2,0.57,-1,-1,1,-1,ESPERAR,ADX < 25 (sin tendencia)
 2026-12-08T07:50:31Z,2026-12-07,META,USD,650.6,Lateral,Tendencia (MM4),19.9,55.1,0.82,-1,1,1,1,ESPERAR,ADX < 25 (sin tendencia)
 2026-12-08T07:50:31Z,2026-12-07,MSFT,USD,458.57,Tendencia bajista,Reversión (EST1),25.2,32.6,0.1,-1,-1,-1,-3,COMPRAR,
+2026-12-09T07:01:40Z,2026-12-07,NAFTRAC.MX,MXN,70.72,Tendencia alcista,Tendencia (MM4),27.8,54.2,0.49,1,1,-1,1,MANTENER,
 2026-12-08T07:50:31Z,2026-12-07,NVDA,USD,130.87,Tendencia bajista,Reversión (EST1),43.7,31.9,0.05,-1,-1,-1,-3,MANTENER,
 2026-12-08T07:50:31Z,2026-12-07,SPY,USD,721.14,Tendencia bajista,Reversión (EST1),25.6,42.0,0.32,-1,-1,-1,-3,COMPRAR,
 2026-12-08T07:50:31Z,2026-12-07,TSLA,USD,368.12,Lateral,Tendencia (MM4),11.7,43.1,0.22,1,-1,-1,-1,MANTENER,ADX < 25 (sin tendencia)
+2026-12-09T07:01:40Z,2026-12-08,AAPL,USD,354.05,Lateral,Tendencia (MM4),11.6,55.5,0.65,1,1,-1,1,MANTENER,Squeeze de volatilidad; ADX < 25 (sin tendencia)
+2026-12-09T07:01:40Z,2026-12-08,AMD,USD,418.96,Lateral,Tendencia (MM4),19.1,41.7,0.23,-1,-1,-1,-3,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-09T07:01:40Z,2026-12-08,AMZN,USD,259.43,Lateral,Tendencia (MM4),8.2,51.8,0.52,1,1,-1,1,MANTENER,ADX < 25 (sin tendencia)
 2026-12-08T07:50:31Z,2026-12-08,BTC-USD,USD,47587.72,Tendencia bajista,Reversión (EST1),53.6,26.3,0.15,-1,-1,-1,-3,MANTENER,RSI < 30 (sobreventa)
+2026-12-09T07:01:40Z,2026-12-08,GOOGL,USD,284.55,Lateral,Tendencia (MM4),15.3,45.4,0.49,-1,-1,-1,-3,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-09T07:01:40Z,2026-12-08,META,USD,660.62,Lateral,Tendencia (MM4),19.0,57.4,0.9,-1,1,1,1,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-09T07:01:40Z,2026-12-08,MSFT,USD,476.88,Tendencia bajista,Reversión (EST1),25.0,42.4,0.31,-1,-1,-1,-3,MANTENER,
+2026-12-09T07:01:40Z,2026-12-08,NVDA,USD,129.86,Tendencia bajista,Reversión (EST1),43.9,31.5,0.06,-1,-1,-1,-3,MANTENER,
+2026-12-09T07:01:40Z,2026-12-08,SPY,USD,724.36,Tendencia bajista,Reversión (EST1),26.2,43.7,0.38,-1,-1,-1,-3,MANTENER,
+2026-12-09T07:01:40Z,2026-12-08,TSLA,USD,364.7,Lateral,Tendencia (MM4),12.8,42.2,0.19,1,-1,-1,-1,MANTENER,ADX < 25 (sin tendencia)
+2026-12-09T07:01:40Z,2026-12-09,BTC-USD,USD,47696.99,Tendencia bajista,Reversión (EST1),53.6,26.6,0.16,-1,-1,-1,-3,MANTENER,RSI < 30 (sobreventa)
