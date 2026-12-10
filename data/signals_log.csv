@@ -94,4 +94,16 @@ fecha_escaneo_utc,fecha_dato,activo,moneda,cierre,regimen,modulo,adx,rsi,pct_b,v
 2026-12-09T07:01:40Z,2026-12-08,NVDA,USD,129.86,Tendencia bajista,Reversión (EST1),43.9,31.5,0.06,-1,-1,-1,-3,MANTENER,
 2026-12-09T07:01:40Z,2026-12-08,SPY,USD,724.36,Tendencia bajista,Reversión (EST1),26.2,43.7,0.38,-1,-1,-1,-3,MANTENER,
 2026-12-09T07:01:40Z,2026-12-08,TSLA,USD,364.7,Lateral,Tendencia (MM4),12.8,42.2,0.19,1,-1,-1,-1,MANTENER,ADX < 25 (sin tendencia)
+2026-12-10T10:42:10Z,2026-12-09,AAPL,USD,352.27,Lateral,Tendencia (MM4),11.0,53.4,0.53,1,1,-1,1,MANTENER,Squeeze de volatilidad; ADX < 25 (sin tendencia)
+2026-12-10T10:42:10Z,2026-12-09,AMD,USD,437.85,Lateral,Tendencia (MM4),19.0,44.8,0.34,-1,-1,-1,-3,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-10T10:42:10Z,2026-12-09,AMZN,USD,257.55,Lateral,Tendencia (MM4),8.0,50.3,0.47,1,1,-1,1,MANTENER,ADX < 25 (sin tendencia)
 2026-12-09T07:01:40Z,2026-12-09,BTC-USD,USD,47696.99,Tendencia bajista,Reversión (EST1),53.6,26.6,0.16,-1,-1,-1,-3,MANTENER,RSI < 30 (sobreventa)
+2026-12-10T10:42:10Z,2026-12-09,FEMSAUBD.MX,MXN,249.2,Tendencia alcista,Tendencia (MM4),39.8,56.0,0.6,1,1,1,3,MANTENER,
+2026-12-10T10:42:10Z,2026-12-09,GOOGL,USD,282.54,Lateral,Tendencia (MM4),15.3,44.2,0.44,-1,-1,-1,-3,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-10T10:42:10Z,2026-12-09,META,USD,651.17,Lateral,Tendencia (MM4),17.8,54.6,0.79,-1,1,1,1,ESPERAR,ADX < 25 (sin tendencia)
+2026-12-10T10:42:10Z,2026-12-09,MSFT,USD,457.89,Tendencia bajista,Reversión (EST1),25.2,36.5,0.13,-1,-1,-1,-3,MANTENER,
+2026-12-10T10:42:10Z,2026-12-09,NAFTRAC.MX,MXN,71.11,Tendencia alcista,Tendencia (MM4),25.3,57.1,0.6,1,1,-1,1,MANTENER,
+2026-12-10T10:42:10Z,2026-12-09,NVDA,USD,132.82,Tendencia bajista,Reversión (EST1),43.9,33.8,0.16,-1,-1,-1,-3,MANTENER,
+2026-12-10T10:42:10Z,2026-12-09,SPY,USD,724.75,Tendencia bajista,Reversión (EST1),27.0,43.9,0.4,-1,-1,-1,-3,MANTENER,
+2026-12-10T10:42:10Z,2026-12-09,TSLA,USD,349.02,Lateral,Tendencia (MM4),13.8,38.3,0.06,1,-1,-1,-1,MANTENER,ADX < 25 (sin tendencia)
+2026-12-10T10:42:10Z,2026-12-10,BTC-USD,USD,47844.11,Tendencia bajista,Reversión (EST1),51.7,31.3,0.22,-1,-1,-1,-3,MANTENER,
